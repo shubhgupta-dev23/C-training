@@ -1,0 +1,14 @@
+#include <stdio.h>
+sum(int a)
+{
+    if (a == 0)
+    {
+        return;
+    }
+    return a + sum(a - 1);
+}
+int main()
+{
+    int data = sum(3);
+    printf("%d", data);
+}
